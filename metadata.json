@@ -1,0 +1,6 @@
+{
+  "name": "DATE HOUSE — Katalog Kurma Premium",
+  "description": "Katalog produk kurma premium dari DATE HOUSE. Jelajahi pilihan Kurma Ajwa, Sukari, Ruthob, Medjool, Mixed Almond, dan Kismis dengan pemesanan praktis melalui WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
