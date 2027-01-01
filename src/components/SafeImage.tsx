@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState, type ReactEventHandler } from 'react';
 import { Package } from 'lucide-react';
 
 interface SafeImageProps {
@@ -7,6 +7,7 @@ interface SafeImageProps {
   className?: string;
   fallbackLabel?: string;
   loading?: 'lazy' | 'eager';
+  onLoad?: ReactEventHandler<HTMLImageElement>;
 }
 
 export function SafeImage({
@@ -15,8 +16,13 @@ export function SafeImage({
   className = 'w-full h-full object-cover',
   fallbackLabel,
   loading = 'lazy',
+  onLoad,
 }: SafeImageProps) {
   const [hasError, setHasError] = useState(false);
+
+  useEffect(() => {
+    setHasError(false);
+  }, [src]);
 
   if (hasError || !src) {
     return (
@@ -40,6 +46,7 @@ export function SafeImage({
       loading={loading}
       referrerPolicy="no-referrer"
       onError={() => setHasError(true)}
+      onLoad={onLoad}
       className={className}
     />
   );

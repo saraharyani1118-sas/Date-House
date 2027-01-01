@@ -32,12 +32,51 @@ export const REAL_PHOTOS = {
   sukariAlmond850g: '/assets/aistudio/WhatsApp_Image_2026-12-15_at_15.05.21_8b567775.jpeg',
   sukariAsalah3kg: '/assets/aistudio/image_d5b57f6b.png',
   sukariAsalahPouch: '/assets/aistudio/image_26f13bd0.png',
-  ajwaBarakaPouch: '/assets/aistudio/image_174911aa.png',
-  ajwaBaraka5kg: '/assets/aistudio/image_2450b71d.png',
-  kismisSimin: '/assets/aistudio/image_5d1e6e98.png',
-  ruthobLibya1kg: '/assets/aistudio/image_503e11b9.png',
+  ajwaBaraka500g: '/assets/aistudio/ajwa_baraka_500g_nologo.jpg',
+  ajwaBaraka1kg: '/assets/aistudio/ajwa_baraka_1kg_nologo.jpg',
+  ajwaBaraka5kg: '/assets/aistudio/ajwa_baraka_5kg_nologo.png',
+  kismisSimin: '/assets/aistudio/kismis_simin_nologo.png',
+  ruthobLibya1kg: '/assets/aistudio/ruthob_libya_nologo.png',
   medjoolPremium: '/assets/aistudio/image_07c7f909.png',
   medjoolClassic: '/assets/aistudio/image_b3b38e94.png',
+  sukari3kgAngle1: '/assets/aistudio/sukari_3kg_angle1.jpg',
+  sukari3kgAngle2: '/assets/aistudio/sukari_3kg_angle2.jpg',
+  sukari3kgFront: '/assets/aistudio/sukari_3kg_front.jpg',
+  sukari3kgTop: '/assets/aistudio/sukari_3kg_top.jpg',
+  sukariNutrition: '/assets/aistudio/imgi_69_id-11134207-7quky-lj3n88ml7bmec3_623aeffb.jpg',
+  ajwaPrem1kgBox: '/assets/aistudio/ajwa_prem_1kg_box.jpg',
+  ajwaPrem1kgCloseup: '/assets/aistudio/ajwa_prem_1kg_closeup.jpg',
+  ajwaPrem1kgHand: '/assets/aistudio/ajwa_prem_1kg_hand.jpg',
+  ajwaPrem1kgTop: '/assets/aistudio/ajwa_prem_1kg_top.jpg',
+  ajwaMed1kgFront: '/assets/aistudio/ajwa_med_1kg_front.jpg',
+  ajwaMed1kgCloseup: '/assets/aistudio/ajwa_med_1kg_closeup.jpg',
+  ajwaMed1kgFlatlay: '/assets/aistudio/ajwa_med_1kg_flatlay.jpg',
+  ajwaMed1kgBox: '/assets/aistudio/ajwa_med_1kg_box.jpg',
+  ajwaMed1kgTray: '/assets/aistudio/ajwa_med_1kg_tray.jpg',
+  ajwaMed1kgAngle: '/assets/aistudio/ajwa_med_1kg_angle.jpg',
+  ajwaRoyal3kgAngle: '/assets/aistudio/ajwa_royal_3kg_angle.jpg',
+  ajwaRoyal3kgTop: '/assets/aistudio/ajwa_royal_3kg_top.jpg',
+  ajwaLuxury3kgTop: '/assets/aistudio/ajwa_luxury_3kg_top.jpg',
+  ajwaLuxury3kgAngle: '/assets/aistudio/ajwa_luxury_3kg_angle.jpg',
+  ajwaDelight3kgAngle: '/assets/aistudio/ajwa_delight_3kg_angle.jpg',
+  ajwaDelight3kgTop: '/assets/aistudio/ajwa_delight_3kg_top.jpg',
+  sukariAlmond850gTop: '/assets/aistudio/sukari_almond_850g_top.jpg',
+  sukariAlmond850gCloseup: '/assets/aistudio/sukari_almond_850g_closeup.jpg',
+  sukariAlmond850gBuckets: '/assets/aistudio/sukari_almond_850g_buckets.jpg',
+  sukariAlmond850gOpen: '/assets/aistudio/sukari_almond_850g_open.jpg',
+  ajwaLuxuryAlAnshary5kg: '/assets/aistudio/ajwa_luxury_al_anshary_5kg_nologo.png',
+  ajwaLuxuryAlAnshary1kg: '/assets/aistudio/ajwa_luxury_al_anshary_1kg_nologo.png',
+  ajwaLuxuryAlAnshary500g: '/assets/aistudio/ajwa_luxury_al_anshary_500g_nologo.png',
+  medjoolClassic1: '/assets/aistudio/imgi_4_id-11134207-7ras9-m4jvaj5iccqy64_13fa3ff3.jpg',
+  medjoolClassic2: '/assets/aistudio/imgi_69_id-11134207-7rasi-m4jvaj5ihz0q34_95b46050.jpg',
+  medjoolClassic3: '/assets/aistudio/imgi_8_id-11134207-7rask-m4jvaj5igkgad8_21b06f5c.jpg',
+  medjoolClassic4: '/assets/aistudio/imgi_7_id-11134207-7rasf-m4jvaj5if5vu3d_edcfb148.jpg',
+  medjoolClassic5: '/assets/aistudio/imgi_6_id-11134207-7rasl-m4jvaj5idrbe81_796ebe1d.jpg',
+  medjoolPremium1: '/assets/aistudio/imgi_6_id-11134207-7rasg-m4pi5pr8xke08e_5e29a14e.jpg',
+  medjoolPremium2: '/assets/aistudio/imgi_8_id-11134207-7rase-m4pinl0586t4b0_bd6185f9.jpg',
+  medjoolPremium3: '/assets/aistudio/imgi_4_id-11134207-7rasf-m4pi5pr8ur94de_2f122085.jpg',
+  medjoolPremium4: '/assets/aistudio/imgi_7_id-11134207-7ras8-m4pi5pr8w5tk88_0c4e4433.jpg',
+  medjoolPremium5: '/assets/aistudio/imgi_69_id-11134207-7rasg-m4pinl0587b2de_b83ac10f.jpg',
 } as const;
 
 export const ALL_CATEGORIES: ProductCategory[] = [
@@ -129,6 +168,10 @@ Simpan di tempat yang sejuk dan kering, terhindar dari sinar matahari langsung. 
       REAL_PHOTOS.ajwaPremium1kg,
       REAL_PHOTOS.ajwaPremium500g,
       REAL_PHOTOS.ajwa7Pcs70g,
+      REAL_PHOTOS.ajwaPrem1kgBox,
+      REAL_PHOTOS.ajwaPrem1kgCloseup,
+      REAL_PHOTOS.ajwaPrem1kgHand,
+      REAL_PHOTOS.ajwaPrem1kgTop,
     ],
     normalPrice: 125000,
     salePrice: null,
@@ -224,6 +267,12 @@ Simpan di tempat yang sejuk dan kering, terhindar dari sinar matahari langsung. 
       REAL_PHOTOS.ajwaMedium1kg,
       REAL_PHOTOS.ajwaMedium500g,
       REAL_PHOTOS.ajwaMedium250g,
+      REAL_PHOTOS.ajwaMed1kgFront,
+      REAL_PHOTOS.ajwaMed1kgCloseup,
+      REAL_PHOTOS.ajwaMed1kgFlatlay,
+      REAL_PHOTOS.ajwaMed1kgBox,
+      REAL_PHOTOS.ajwaMed1kgTray,
+      REAL_PHOTOS.ajwaMed1kgAngle,
     ],
     normalPrice: 65000,
     salePrice: null,
@@ -316,6 +365,11 @@ Simpan di tempat yang sejuk dan kering serta terhindar dari sinar matahari langs
       REAL_PHOTOS.sukariBox1kg,
       REAL_PHOTOS.sukariEmber850g,
       REAL_PHOTOS.sukariCastle3kg,
+      REAL_PHOTOS.sukari3kgAngle1,
+      REAL_PHOTOS.sukari3kgAngle2,
+      REAL_PHOTOS.sukari3kgFront,
+      REAL_PHOTOS.sukari3kgTop,
+      REAL_PHOTOS.sukariNutrition,
     ],
     normalPrice: 75000,
     salePrice: null,
@@ -368,6 +422,7 @@ Simpan di tempat yang sejuk dan kering serta terhindar dari sinar matahari langs
       { label: 'Nomor Sertifikat Halal', value: 'ID32110027550970925' },
       { label: 'Nomor Izin Edar PSAT', value: 'PL 327507031310224' },
       { label: 'Nomor pada Kemasan 3 kg', value: 'KEMTAN RI PL 32.75-C.XX.76-02-00433-10/21' },
+      { label: 'Nilai Gizi (per 100 g)', value: 'Kalori 384 (lemak 95) · Lemak Total 0,25 g · Lemak Jenuh 0 g · Lemak Trans 0 g · Kolesterol 0,25 mg · Natrium 22 mg · Kalsium 5% · Karbohidrat Total 93 g (Serat 7 g, Gula 71 g) · Protein 2 g' },
       { label: 'Saran Penyimpanan', value: 'Simpan di tempat sejuk dan kering, terhindar dari sinar matahari langsung; tutup rapat atau gunakan wadah kedap udara setelah dibuka' },
     ],
     arrivalOrder: 15,
@@ -386,6 +441,10 @@ Simpan di tempat yang sejuk dan kering serta terhindar dari sinar matahari langs
       REAL_PHOTOS.sukariAlmond250g,
       REAL_PHOTOS.sukariAlmond500g,
       REAL_PHOTOS.sukariAlmond850g,
+      REAL_PHOTOS.sukariAlmond850gOpen,
+      REAL_PHOTOS.sukariAlmond850gBuckets,
+      REAL_PHOTOS.sukariAlmond850gTop,
+      REAL_PHOTOS.sukariAlmond850gCloseup,
     ],
     normalPrice: 75000,
     salePrice: null,
@@ -440,7 +499,11 @@ Simpan di tempat yang sejuk dan kering serta terhindar dari sinar matahari langs
       'Varian dus besar Kurma Ajwa Al Madinah grade Royal kemasan 3 kg (1 karton isi 4 dus).',
     description:
       'Kurma Ajwa Organik Royal dalam dus 3 kg cocok untuk persediaan keluarga besar, keperluan berbagi, maupun pemesanan kembali untuk acara dan bingkisan. Dapatkan harga grosir Rp560.000/dus untuk pembelian 1 karton (isi 4 dus).',
-    images: [REAL_PHOTOS.ajwaRoyal3kg],
+    images: [
+      REAL_PHOTOS.ajwaRoyal3kg,
+      REAL_PHOTOS.ajwaRoyal3kgTop,
+      REAL_PHOTOS.ajwaRoyal3kgAngle,
+    ],
     normalPrice: 570000,
     salePrice: null,
     weightSummary: '3 kg (1 karton isi 4 dus)',
@@ -479,7 +542,11 @@ Simpan di tempat yang sejuk dan kering serta terhindar dari sinar matahari langs
       'Kurma Ajwa Al Madinah grade Luxury kemasan dus 3 kg bernuansa emas (1 karton isi 4 dus).',
     description:
       'Varian dus 3 kg Kurma Ajwa Organik Luxury menawarkan presentasi kotak putih-emas yang rapi untuk kebutuhan stok rumah tangga atau kebutuhan berbagi dalam jumlah lebih banyak.',
-    images: [REAL_PHOTOS.ajwaLuxury3kg],
+    images: [
+      REAL_PHOTOS.ajwaLuxury3kg,
+      REAL_PHOTOS.ajwaLuxury3kgTop,
+      REAL_PHOTOS.ajwaLuxury3kgAngle,
+    ],
     normalPrice: 495000,
     salePrice: null,
     weightSummary: '3 kg (1 karton isi 4 dus)',
@@ -518,7 +585,11 @@ Simpan di tempat yang sejuk dan kering serta terhindar dari sinar matahari langs
       'Kurma Ajwa Al Madinah grade Delight dus karton 3 kg motif marun-emas (1 karton isi 4 dus).',
     description:
       'Kurma Ajwa Organik Delight kemasan 3 kg dirancang untuk kebutuhan konsumsi keluarga atau pembagian dalam porsi besar dengan kemasan dus yang kokoh.',
-    images: [REAL_PHOTOS.ajwaDelight3kg],
+    images: [
+      REAL_PHOTOS.ajwaDelight3kg,
+      REAL_PHOTOS.ajwaDelight3kgTop,
+      REAL_PHOTOS.ajwaDelight3kgAngle,
+    ],
     normalPrice: 405000,
     salePrice: null,
     weightSummary: '3 kg (1 karton isi 4 dus)',
@@ -723,7 +794,7 @@ Cara penyimpanan:
     category: 'Kurma Ajwa',
     shortDescription:
       'Pilihan Kurma Ajwa Baraka Al Anshary: pouch 500 g (Rp100.000), 1 kg (Rp190.000), dan dus 5 kg (Rp890.000).',
-    description: `Kurma Ajwa Baraka Al Anshary Premium Luxury Asli Madinah Oleh Oleh Haji dan Umroh
+    description: `Kurma Ajwa Baraka Al Anshary Premium Asli Madinah
 
 Kurma Ajwa, dikenal sebagai Kurma Nabi, adalah kurma favorit Nabi Muhammad SAW yang berasal dari Madinah. Meski kecil, kurma ini kaya manfaat kesehatan.
 
@@ -741,7 +812,7 @@ Berikut 10 keistimewaan atau manfaat Kurma Ajwa yang perlu Anda ketahui:
 - Mencegah anemia
 - Sumber energi
 
-Keunggulan Ajwa Baraka Al Anshary Sultan Arab:
+Keunggulan Ajwa Baraka Al Anshary:
 - Original asli Madinah
 - Ajwa panenan terbaru
 - Kemasan premium
@@ -757,7 +828,11 @@ Kandungan Kurma Ajwa:
 - 15 jenis garam mineral
 - 14 asam lemak
 - 23 asam amino, dan serat tinggi`,
-    images: [REAL_PHOTOS.ajwaBaraka5kg, REAL_PHOTOS.ajwaBarakaPouch],
+    images: [
+      REAL_PHOTOS.ajwaBaraka5kg,
+      REAL_PHOTOS.ajwaBaraka1kg,
+      REAL_PHOTOS.ajwaBaraka500g,
+    ],
     normalPrice: 100000,
     salePrice: null,
     weightSummary: '500 g · 1 kg · 5 kg (Dus)',
@@ -765,7 +840,7 @@ Kandungan Kurma Ajwa:
       {
         id: 'ajwa-baraka-500g',
         label: '500 gram (Pouch)',
-        image: REAL_PHOTOS.ajwaBarakaPouch,
+        image: REAL_PHOTOS.ajwaBaraka500g,
         normalPrice: 100000,
         salePrice: null,
         unitLabel: 'pouch',
@@ -773,7 +848,7 @@ Kandungan Kurma Ajwa:
       {
         id: 'ajwa-baraka-1kg',
         label: '1 kg (Pouch)',
-        image: REAL_PHOTOS.ajwaBarakaPouch,
+        image: REAL_PHOTOS.ajwaBaraka1kg,
         normalPrice: 190000,
         salePrice: null,
         unitLabel: 'pouch',
@@ -790,7 +865,7 @@ Kandungan Kurma Ajwa:
     labels: ['New Arrival'],
     availability: 'Tersedia',
     packagingInfo:
-      'Tersedia standing pouch bernuansa putih-emas (500 g & 1 kg) dan dus karton kuning-hitam Baraka Almadinah For Dates / Al Anshary (5 kg).',
+      'Tersedia standing pouch bernuansa krem-hitam-emas (500 g & 1 kg) dan dus karton kuning-hitam Baraka Almadinah For Dates / Al Anshary (5 kg).',
     productDetails: [
       { label: 'Kategori', value: 'Kurma Ajwa' },
       { label: 'Merek / Varian', value: 'Baraka Al Anshary' },
@@ -913,7 +988,14 @@ Keunggulan Produk:
 Kurma Medjool kerap dikenal sebagai Rajanya Kurma. Ukurannya yang jauh lebih besar dari varian kurma lainnya menjadikan Medjool salah satu varian tereksklusif dan mewah. Medjool berwarna coklat kegelapan dengan kulit yang sedikit berkeriput dengan tekstur daging yang lembut dan begitu legit yang meleleh di mulut. Cocok untuk berbagai acara ataupun sebagai buah tangan yang eksklusif.
 
 Kurma Medjool Al Aqsa ditanam di tanah Palestina, dikerjakan serta dibudidayakan oleh petani asli Palestina. Sehingga turut berkontribusi untuk perekonomian masyarakat Palestina. Krisis air yang terjadi di sana menyebabkan para petani harus membeli air untuk budidaya kebun kurma sehingga biaya produksi menjadi lebih tinggi untuk menghasilkan kurma yang berkualitas. Kurma Medjool Al Aqsa berukuran 5–6 cm serta berdaging tebal dan lembut.`,
-    images: [REAL_PHOTOS.medjoolClassic],
+    images: [
+      REAL_PHOTOS.medjoolClassic,
+      REAL_PHOTOS.medjoolClassic3,
+      REAL_PHOTOS.medjoolClassic2,
+      REAL_PHOTOS.medjoolClassic1,
+      REAL_PHOTOS.medjoolClassic4,
+      REAL_PHOTOS.medjoolClassic5,
+    ],
     normalPrice: 85000,
     salePrice: null,
     weightSummary: '250 g · 500 g · 1 kg (Box Classic)',
@@ -976,7 +1058,14 @@ Kurma Medjool Al Aqsa ditanam di tanah Palestina, dikerjakan serta dibudidayakan
 Kurma Medjoul kerap dikenal sebagai Rajanya Kurma. Ukurannya yang jauh lebih besar dari varian kurma lainnya menjadikan Medjool salah satu varian tereksklusif dan mewah. Medjool berwarna coklat kegelapan dengan kulit yang sedikit berkeriput dengan tekstur daging yang lembut dan begitu legit yang meleleh di mulut. Cocok untuk berbagai acara ataupun sebagai buah tangan yang eksklusif.
 
 Kurma Medjool Al Aqsa ditanam di tanah Palestina, dikerjakan serta dibudidayakan oleh petani asli Palestina. Sehingga turut berkontribusi untuk perekonomian masyarakat Palestina. Krisis air yang terjadi di sana menyebabkan para petani harus membeli air untuk budidaya kebun kurma sehingga biaya produksi menjadi lebih tinggi untuk menghasilkan kurma yang berkualitas. Kurma Medjool Al Aqsa Premium berukuran 5–6 cm serta berdaging tebal dan lembut.`,
-    images: [REAL_PHOTOS.medjoolPremium],
+    images: [
+      REAL_PHOTOS.medjoolPremium,
+      REAL_PHOTOS.medjoolPremium5,
+      REAL_PHOTOS.medjoolPremium2,
+      REAL_PHOTOS.medjoolPremium3,
+      REAL_PHOTOS.medjoolPremium4,
+      REAL_PHOTOS.medjoolPremium1,
+    ],
     normalPrice: 95000,
     salePrice: null,
     weightSummary: '250 g · 500 g · 1 kg (Box Premium)',
@@ -1025,6 +1114,99 @@ Kurma Medjool Al Aqsa ditanam di tanah Palestina, dikerjakan serta dibudidayakan
       { label: 'Logo Sertifikasi Kemasan', value: 'Halal Indonesia' },
     ],
     arrivalOrder: 23,
+  },
+  {
+    id: 'dh-ajwa-luxury-al-anshary',
+    slug: 'kurma-ajwa-luxury-al-anshary',
+    name: 'Kurma Ajwa Luxury Al Anshary',
+    brand: 'Al Anshary',
+    category: 'Kurma Ajwa',
+    shortDescription:
+      'Pilihan Kurma Ajwa Luxury Al Anshary: pouch 500 g (Rp90.000), 1 kg (Rp170.000), dan dus 5 kg (Rp740.000).',
+    description: `Kurma Ajwa Luxury Al Anshary Asli Madinah
+
+Kurma Ajwa, dikenal sebagai Kurma Nabi, adalah kurma favorit Nabi Muhammad SAW yang berasal dari Madinah. Meski kecil, kurma ini kaya manfaat kesehatan.
+
+Dalam hadist Rasulullah SAW, menganjurkan seseorang untuk mengkonsumsi tujuh butir buah kurma Ajwa setiap pagi. "Barangsiapa mengkonsumsi tujuh butir kurma Ajwah pada pagi hari, maka hari itu ia tidak akan terkena racun maupun sihir." (HR Al-Bukhari dan Muslim).
+
+Berikut 10 keistimewaan atau manfaat Kurma Ajwa yang perlu Anda ketahui:
+- Melancarkan saluran pencernaan
+- Meningkatkan daya tahan tubuh
+- Menstabilkan tekanan darah
+- Menjaga kesehatan jantung
+- Mencegah diabetes
+- Meningkatkan fertilitas
+- Membantu ibu hamil dan menyusui
+- Menjaga kesehatan tulang
+- Mencegah anemia
+- Sumber energi
+
+Keunggulan Ajwa Luxury Al Anshary:
+- Original asli Madinah
+- Ajwa panenan terbaru
+- Kemasan premium
+- Sudah melalui Quality Control
+- Kualitas terbaik InsyaaAllah
+- Ajwa organik
+- Ukuran jumbo
+- Garansi 100% jika kutuan, rusak atau lembek
+
+Kandungan Kurma Ajwa:
+- Vitamin esensial
+- Magnesium & Kalium
+- 15 jenis garam mineral
+- 14 asam lemak
+- 23 asam amino, dan serat tinggi`,
+    images: [
+      REAL_PHOTOS.ajwaLuxuryAlAnshary5kg,
+      REAL_PHOTOS.ajwaLuxuryAlAnshary1kg,
+      REAL_PHOTOS.ajwaLuxuryAlAnshary500g,
+    ],
+    normalPrice: 90000,
+    salePrice: null,
+    weightSummary: '500 g · 1 kg · 5 kg (Dus)',
+    variants: [
+      {
+        id: 'ajwa-luxury-al-anshary-500g',
+        label: '500 gram (Pouch)',
+        image: REAL_PHOTOS.ajwaLuxuryAlAnshary500g,
+        normalPrice: 90000,
+        salePrice: null,
+        unitLabel: 'pouch',
+      },
+      {
+        id: 'ajwa-luxury-al-anshary-1kg',
+        label: '1 kg (Pouch)',
+        image: REAL_PHOTOS.ajwaLuxuryAlAnshary1kg,
+        normalPrice: 170000,
+        salePrice: null,
+        unitLabel: 'pouch',
+      },
+      {
+        id: 'ajwa-luxury-al-anshary-5kg',
+        label: '5 kg (Dus)',
+        image: REAL_PHOTOS.ajwaLuxuryAlAnshary5kg,
+        normalPrice: 740000,
+        salePrice: null,
+        unitLabel: 'dus',
+      },
+    ],
+    labels: ['New Arrival'],
+    availability: 'Tersedia',
+    packagingInfo:
+      'Tersedia standing pouch bernuansa putih-hijau (500 g & 1 kg) dan dus karton kuning-hitam Ajwa Luxury Al Anshary (5 kg).',
+    productDetails: [
+      { label: 'Kategori', value: 'Kurma Ajwa' },
+      { label: 'Brand', value: 'Al Anshary' },
+      { label: 'Varian', value: 'Ajwa Luxury' },
+      { label: 'Harga 500 gram', value: 'Rp90.000 / pouch' },
+      { label: 'Harga 1 kg', value: 'Rp170.000 / pouch' },
+      { label: 'Harga Dus 5 kg', value: 'Rp740.000 / dus' },
+      { label: 'Kemasan', value: 'Pouch (500 g & 1 kg) / Dus (5 kg)' },
+      { label: 'Logo Sertifikasi Kemasan', value: 'Halal Indonesia, Badan POM, ISO 22000, GlobalG.A.P.' },
+      { label: 'Saran Penyimpanan', value: 'Simpan di tempat sejuk dan kering; tutup rapat setelah dibuka' },
+    ],
+    arrivalOrder: 24,
   },
 ];
 

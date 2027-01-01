@@ -4,7 +4,7 @@ import { ProductCard } from '../components/ProductCard';
 import { SafeImage } from '../components/SafeImage';
 import { WhatsAppIcon } from '../components/WhatsAppIcon';
 import { SITE_CONFIG } from '../config/site';
-import { PRODUCTS } from '../data/products';
+import { PRODUCTS, REAL_PHOTOS } from '../data/products';
 import type { Product } from '../types/catalog';
 import {
   buildProductOrderMessage,
@@ -38,6 +38,9 @@ export function ProductDetailPage({
     setSelectedVariantId(firstVariant?.id ?? '');
     setQuantity(firstVariant?.minOrderQty ?? 1);
   }, [product.id, product.variants]);
+
+  const activeImageSrc = product.images[selectedImageIdx] ?? product.images[0];
+  const isInfographic = activeImageSrc === REAL_PHOTOS.sukariNutrition;
 
   const activeVariant =
     product.variants.find((v) => v.id === selectedVariantId) ?? product.variants[0];
@@ -99,13 +102,21 @@ export function ProductDetailPage({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           {/* Left: Gallery */}
           <div className="lg:col-span-6 lg:sticky lg:top-28 space-y-4">
-            <div className="relative aspect-[4/5] max-w-[520px] mx-auto w-full overflow-hidden bg-[#F5F2EC] border border-[#40291F]/10">
+            <div
+              className={`relative aspect-[4/5] max-w-[520px] mx-auto w-full overflow-hidden border border-[#40291F]/10 ${
+                isInfographic ? 'bg-white' : 'bg-[#F5F2EC]'
+              }`}
+            >
               <SafeImage
-                src={product.images[selectedImageIdx] ?? product.images[0]}
+                src={activeImageSrc}
                 alt={`${product.name} — gambar ${selectedImageIdx + 1}`}
                 fallbackLabel={product.name}
                 loading="eager"
-                className="w-full h-full object-cover object-[50%_60%]"
+                className={
+                  isInfographic
+                    ? 'w-full h-full object-contain'
+                    : 'w-full h-full object-cover object-center'
+                }
               />
             </div>
 
